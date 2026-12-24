@@ -1,5 +1,26 @@
 [
   {
+    "id": 51489867033,
+    "source": "github-actions",
+    "simulator": "verilator",
+    "run_number": 6,
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/marianitachris/cva6_mx_formats/actions/runs/51489867033",
+    "head_branch": "master",
+    "head_sha": "742dc82a",
+    "event": "schedule",
+    "created_at": "2026-12-24T02:16:09Z",
+    "updated_at": "2026-12-24T02:27:04Z",
+    "run_started_at": "2026-12-24T02:16:09Z",
+    "duration_seconds": 655,
+    "total_jobs": 0,
+    "passed_jobs": 0,
+    "failed_jobs": 0,
+    "skipped_jobs": 0,
+    "jobs": []
+  },
+  {
     "id": 51223371159,
     "source": "github-actions",
     "simulator": "verilator",
